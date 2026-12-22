@@ -12,6 +12,9 @@ Allow: /slopecalculator
 Allow: /markdowntohtml
 Allow: /OSCheck
 Allow: /clock
+Allow: /todolist
+Allow: /fastcheapgoodswitch
+Allow: /calculatorV2
 
 # Disallow AI crawlers
 
