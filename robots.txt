@@ -3,7 +3,7 @@
 
 # Rules for all crawer
 
-User-agent:*
+User-agent: *
 Allow: /
 
 # Disallow AI crawlers
@@ -57,20 +57,37 @@ User-agent: Bytespider
 Disallow: /
 
 User-agent: Diffbot
-Disallow:/
+Disallow: /
 
-User-agent:ImagesiftBot
-Disallow:/
+User-agent: ImagesiftBot
+Disallow: /
 
-User-agent:Amzn-SearchBot
-Disallow:/
+User-agent: Amzn-SearchBot
+Disallow: /
 
-User-agent:Bravebot
-Disallow:/
+User-agent: Bravebot
+Disallow: /
 
-User-agent:DuckAssistBot
-Disallow:/
+User-agent: DuckAssistBot
+Disallow: /
 
+User-agent: YouBot
+Disallow: /
+
+User-agent: ExaBot
+Disallow: /
+
+User-agent: Perplexity-User
+Disallow: /
+
+User-agent: MistralAI-User
+Disallow: /
+
+User-agent: Kimi-User
+Disallow: /
+
+User-agent: Amzn-User
+Disallow: /
 
 # Disallow other crawlers
 
@@ -142,5 +159,3 @@ Disallow: /
 
 User-agent: PetalBot
 Disallow: /
-
-
