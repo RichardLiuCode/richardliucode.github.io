@@ -62,6 +62,9 @@ Disallow:/
 User-agent:ImagesiftBot
 Disallow:/
 
+User-agent:Amzn-SearchBot
+Disallow:/
+
 
 # Disallow other crawlers
 
