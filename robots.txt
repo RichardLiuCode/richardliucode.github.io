@@ -68,6 +68,9 @@ Disallow:/
 User-agent:Bravebot
 Disallow:/
 
+User-agent:DuckAssistBot
+Disallow:/
+
 
 # Disallow other crawlers
 
