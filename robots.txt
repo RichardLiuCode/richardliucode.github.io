@@ -15,6 +15,7 @@ Allow: /clock
 Allow: /todolist
 Allow: /fastcheapgoodswitch
 Allow: /calculatorV2
+Allow: /caesarcipherapp
 
 # Disallow AI crawlers
 
