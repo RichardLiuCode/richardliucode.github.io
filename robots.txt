@@ -77,7 +77,7 @@ Disallow:/
 User-agent: MJ12bot
 Disallow: /
 
-User-agent: Mediapartners-Google*
+User-agent: Mediapartners-Google
 Disallow: /
 
 User-agent: sitecheck.internetseer.com
