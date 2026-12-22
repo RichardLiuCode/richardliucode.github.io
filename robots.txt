@@ -20,6 +20,9 @@ Disallow: /
 User-agent: Google-Extended
 Disallow: /
 
+User-agent: Google-CloudVertexBot
+Disallow: /
+
 User-agent: ClaudeBot
 Disallow: /
 
@@ -52,6 +55,13 @@ Disallow: /
 
 User-agent: Bytespider
 Disallow: /
+
+User-agent: Diffbot
+Disallow:/
+
+User-agent:ImagesiftBot
+Disallow:/
+
 
 # Disallow other crawlers
 
