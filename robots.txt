@@ -65,6 +65,9 @@ Disallow:/
 User-agent:Amzn-SearchBot
 Disallow:/
 
+User-agent:Bravebot
+Disallow:/
+
 
 # Disallow other crawlers
 
